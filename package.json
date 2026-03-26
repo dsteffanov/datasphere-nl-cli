@@ -1,0 +1,51 @@
+{
+  "name": "datasphere-nl-cli",
+  "version": "0.1.0",
+  "description": "Natural language interface for the SAP Datasphere CLI — no AI required",
+  "author": "Denis Stefanov",
+  "license": "MIT",
+  "keywords": [
+    "sap",
+    "datasphere",
+    "cli",
+    "natural-language",
+    "automation",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dsteffanov/datasphere-nl-cli"
+  },
+  "homepage": "https://github.com/dsteffanov/datasphere-nl-cli#readme",
+  "bugs": {
+    "url": "https://github.com/dsteffanov/datasphere-nl-cli/issues"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint . --ext .ts"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.ts"
+    ]
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node20": "^20.1.9",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.5.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.7.0",
+    "markdownlint-cli": "^0.48.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.5"
+  }
+}
